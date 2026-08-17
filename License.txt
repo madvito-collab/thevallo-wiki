@@ -1,0 +1,103 @@
+
+Pixel Sans — Font Licence
+Version 1.0
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Overview
+
+This licence covers both the free and commercial use
+of Pixel Sans.
+
+By downloading, installing, or using the font, you
+agree to these terms.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2. Free Use
+
+Pixel Sans may be used free of charge in personal and
+non-commercial projects.
+
+Game jam entries are permitted as non-commercial use,
+including jams with prizes, provided the entry is free
+to play. A commercial licence is required if the entry
+is later released commercially.
+
+If your project is released publicly, you must credit
+"Pixel Sans by odd sock". Attribution is not required
+for private projects.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3. Commercial Use
+
+A payment of $20 USD or more grants a commercial
+licence to an individual or studio of any size,
+including anyone working on its projects.
+
+The licence covers unlimited projects, has no expiry,
+and does not require attribution.
+
+Your itch.io receipt and Commercial Grant are proof of
+your commercial licence.
+
+A commercial licence belongs to the individual or
+studio that purchased it and cannot be transferred to
+another individual or organisation.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4. Permitted Use
+
+Both tiers may use and embed Pixel Sans in games, apps,
+websites, print, video, and other finished work.
+
+The font may be converted, subsetted, rasterised, or
+modified as needed.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5. Restrictions
+
+Do not sell, sublicense, redistribute, upload, or share
+Pixel Sans as a standalone or reusable font.
+
+Do not include the font in asset packs, templates,
+tools, or other products where it can be accessed or
+reused by others.
+
+Open-source projects may include an unmodified copy of
+Pixel Sans in a public repository, provided this licence
+is included with it. Pixel Sans remains covered by this
+licence, not the project’s open-source licence.
+
+Modified or converted versions remain covered by this
+licence and may not be redistributed.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6. Ownership & Warranty
+
+Pixel Sans is licensed, not sold. All rights to the
+font remain with odd sock.
+
+The font is provided as-is, without warranty, to the
+extent allowed by law. odd sock accepts no liability
+for any damages arising from use of the font.
+
+The licence version included with your download applies
+to that copy of the font.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Pixel Sans by odd sock
+hello@oddsock.games
+
